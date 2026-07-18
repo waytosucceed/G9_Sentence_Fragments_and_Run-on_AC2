@@ -1,0 +1,158 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "\"The dog ran the cat meowed\" is a _____ sentence.",
+    "options": ["Run-on", "Complete", "Fragment"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "_____ is a group of words that expresses a complete thought.",
+    "options": ["Word", "Sentence", "Fragment"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "A complete sentence has a _____ and a _____.",
+    "options": ["subject, predicate", "predicate, verb", "conjunction, subject"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "Fill in the blank to make a complete sentence: \"The baby ___.\"",
+    "options": ["crying", "is crying", "in the crib"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Fill in the blank to complete the sentence: \"She ___ a new dress.\"",
+    "options": ["buying", "buys", "in the store"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which of the following is a complete sentence?",
+    "options": ["The dog", "Ran in the park", "The cat meowed loudly."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which of these is a fragment sentence?",
+    "options": ["I love to read books.", "Playing in the rain", "She went to the store."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "What do we call a sentence that joins two or more complete sentences without proper punctuation?",
+    "options": ["Complete sentence", "Fragment sentence", "Run-on sentence"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Which of these is a complete sentence?",
+    "options": ["Went to the beach", "The sun was shining brightly.", "Playing in the sand"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Which of these is a run-on sentence?",
+    "options": [
+      "I went to the park my friend was there.",
+      "I like to play soccer. I also enjoy basketball.",
+      "My favourite colour is blue."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "What do we call a sentence that is missing a subject or a predicate?",
+    "options": ["Complete sentence", "Run-on sentence", "Fragment sentence", "All of the above"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which of these is a run-on sentence?",
+    "options": [
+      "I love to eat ice cream. It's my favourite dessert.",
+      "I went to the park I played on the swings.",
+      "The dog barked loudly."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q13",
+    "question": "How can we fix a fragment sentence?",
+    "options": [
+      "Remove all punctuation",
+      "Add more words",
+      "Add a subject or a predicate"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Which of these is a complete sentence?",
+    "options": ["Rode my bike", "The bird sang a beautiful song.", "After the rain stopped"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Identify the fragment:",
+    "options": [
+      "She likes to read books.",
+      "During the summer vacation.",
+      "The cat slept on the mat."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16",
+    "question": "Choose the run-on sentence:",
+    "options": [
+      "I like ice cream, and my brother likes cake.",
+      "The sun is shining the birds are singing.",
+      "She runs every morning."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q17",
+    "question": "How do we fix a run-on sentence?",
+    "options": [
+      "Remove all punctuation",
+      "Add more words",
+      "Separate the sentences with a period or a conjunction"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q18",
+    "question": "Which of the following is a fragment?",
+    "options": [
+      "They went home.",
+      "Jumping over the fence.",
+      "We ate pizza for dinner."
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q19",
+    "question": "Choose the complete sentence:",
+    "options": [
+      "The girl sings beautifully.",
+      "After the movie ended.",
+      "When the dog barks."
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20",
+    "question": "Identify the run-on sentence:",
+    "options": [
+      "He went to the store he bought some milk.",
+      "They are playing soccer.",
+      "I like apples."
+    ],
+    "correct": 0
+  }
+]
